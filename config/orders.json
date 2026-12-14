@@ -1,0 +1,9 @@
+{
+  "columns": {
+    "order_id": {"type": "BIGINT", "nullable": false},
+    "customer_id": {"type": "BIGINT", "nullable": false},
+    "amount": {"type": "DOUBLE", "nullable": false, "sum_tolerance": 0.01},
+    "status": {"type": "VARCHAR", "nullable": false}
+  },
+  "unique_keys": ["order_id"]
+}

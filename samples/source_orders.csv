@@ -1,0 +1,6 @@
+order_id,customer_id,amount,status
+101,1,125.50,PAID
+102,2,80.00,PENDING
+103,3,42.25,PAID
+104,4,19.99,REFUNDED
+105,5,200.00,PAID
