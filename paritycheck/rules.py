@@ -14,6 +14,8 @@ def load_rules(path):
         if kind not in ALLOWED_TYPES:
             raise ValueError(f"Unsupported type {kind} for column {name}")
         rule["type"] = kind
+        if "sum_tolerance" in rule and float(rule["sum_tolerance"]) < 0:
+            raise ValueError(f"sum_tolerance for {name} cannot be negative")
     keys = data.get("unique_keys", [])
     if not isinstance(keys, list) or any(not isinstance(k, str) for k in keys):
         raise ValueError("'unique_keys' must be a list of column names")
